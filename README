@@ -136,6 +136,10 @@ or if you use Linux system, probably you can install rpm with yum.
 
   # yum install --enablerepo=rawhide ibus-anthy
 
+or if you use openSUSE, you can install the package with zypper.
+
+  # zypper install ibus-anthy
+
 
 #5. Run iBus
 * Run ibus-daemon to start ibus daemon with either way:
